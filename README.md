@@ -1,50 +1,50 @@
-<h1 align="center">Şule Yılmaz</h1>
-<p align="center"><b>Building AI-powered iOS products.</b><br>Software Engineering @ Istanbul Beykent University · Istanbul, Turkey</p>
+<h1 align="center">Hi, I'm Şule 👋</h1>
+<p align="center"><b>iOS Developer · Software Engineering Student</b><br>I build iOS apps with Swift, SwiftUI, ARKit, and CoreML.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sule-yilmaz22/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/sule-yilmaz22/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
----
+### About me
 
-### Vision
+- 🎓 Software Engineering student at **Istanbul Beykent University**
+- 📱 25+ projects on GitHub, mostly native iOS apps
+- 🧠 Interested in **AI, augmented reality, and on-device machine learning** on mobile
+- 🌱 Currently improving: MVVM architecture, unit testing, App Store-ready UI
+- 🤝 Open to **internship** opportunities and collaborations
+- 📍 Istanbul, Turkey
 
-I turn ideas into polished iOS products, from the first sketch to an App Store-ready experience. My focus is on apps where **AI, AR, and on-device ML** solve everyday problems.
+### Featured projects
 
-### Now Building
-
-- **SkinRoutine**: a personal skincare routine app for iOS *(in development)*
-- **[StudyFlowAI](https://github.com/sulesyy/StudyFlowAI)**: an AI study planner with course tracking, PDF tools, quizzes, and flashcards
-
-### Product Portfolio
-
-| Product | What it does | Tech |
+| Project | Description | Tech |
 |---|---|---|
-| [StudyFlowAI](https://github.com/sulesyy/StudyFlowAI) | AI-generated summaries, quizzes, and study plans | SwiftUI · Gemini |
-| [NoteSummarizer](https://github.com/sulesyy/NoteSummarizer) | OCR + PDF import, summarization, and text-to-speech | SwiftUI · Vision |
-| [ARVideoOverlay](https://github.com/sulesyy/ARVideoOverlay) | Plays video on real-world images | ARKit |
-| [AR-Ruler](https://github.com/sulesyy/AR-Ruler) | Measures real objects with AR | ARKit · SceneKit |
-| [FoodIQ](https://github.com/sulesyy/FoodIQ) | Identifies food from photos | CoreML · Vision |
-| [UrbanAura](https://github.com/sulesyy/UrbanAura) | Travel recommendation platform | Spring Boot |
+| [StudyFlowAI](https://github.com/sulesyy/StudyFlowAI) | Study planner with course tracking, AI summaries, quizzes, and PDF tools | SwiftUI · Gemini API |
+| [NoteSummarizer](https://github.com/sulesyy/NoteSummarizer) | Text summarizer with OCR, PDF import, and text-to-speech | SwiftUI · Vision |
+| [ARVideoOverlay](https://github.com/sulesyy/ARVideoOverlay) | Plays video on top of detected real-world images | ARKit |
+| [AR-Ruler](https://github.com/sulesyy/AR-Ruler) | Measures distances in AR using 3D vector math | ARKit · SceneKit |
+| [FoodIQ](https://github.com/sulesyy/FoodIQ) | Classifies food images with an ML model | CoreML · Vision |
+| [UrbanAura](https://github.com/sulesyy/UrbanAura) | Travel recommendation web app with auth and favorites | Spring Boot |
 
-### Stack
+### Tech stack
 
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white)
-![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat&logo=apple&logoColor=white)
-![ARKit](https://img.shields.io/badge/ARKit-000000?style=flat&logo=apple&logoColor=white)
-![CoreML](https://img.shields.io/badge/CoreML-34AADC?style=flat&logo=apple&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+**iOS:**
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat-square&logo=apple&logoColor=white)
+![ARKit](https://img.shields.io/badge/ARKit-000000?style=flat-square&logo=apple&logoColor=white)
+![CoreML](https://img.shields.io/badge/CoreML-34AADC?style=flat-square&logo=apple&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 
-### How I Work
+**Backend & Web:**
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- Product first: every feature has to earn its place
-- Clean SwiftUI architecture (MVVM, testable code)
-- Secure by default: no API keys in source
-- App Store-quality UI polish
+**Tools:**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
----
+### Contact
 
-<p align="center"><i>Open to internships, collaborations, and product ideas. Let's build something.</i></p>
+The easiest way to reach me is through [LinkedIn](https://www.linkedin.com/in/sule-yilmaz22/).
